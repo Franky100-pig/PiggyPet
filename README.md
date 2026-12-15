@@ -37,8 +37,8 @@ These are window captures of the running app — only the pet's own layer, so no
 - Native on both sides — Swift / AppKit on macOS (~100 KB), C# / WinForms on Windows (~130 KB exe). No Electron, no Chromium.
 - Borderless transparent floating panel, no Dock icon
 - Pixel-accurate click-through: transparent parts of the sprite pass clicks to the app underneath
-- Sleep state with a breathing Zzz, tap-to-switch (image or text), drag-to-move, position memory
-- Launch at login, enabled on first run and switchable any time from the menu
+- Sleep state with a breathing Zzz, tap-to-switch texts and images, drag-to-move
+- Launch at login, enabled on first run and can be turned off any time from the menu
 - App icon generated from the source artwork by `scripts/make_icon.py`
 - First launch shows a one-time hint, and 关于 PiggyPet in the menu shows the version and links to the project page
 - Re-clamps itself when the display layout changes, so unplugging a monitor never strands it off-screen
